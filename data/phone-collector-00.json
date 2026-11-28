@@ -2883,6 +2883,63 @@
         "changedPrices": 0,
         "unchangedPrices": 0
       }
+    },
+    {
+      "at": "2026-11-28T23:03:34.036Z",
+      "offers": [
+        {
+          "store": "REDMAGIC Brasil",
+          "title": "REDMAGIC 11 Air 12GB/256GB",
+          "brand": "REDMAGIC",
+          "model": "11 Air",
+          "price": 3799,
+          "url": "https://br.redmagic.gg/products/redmagic-11-air",
+          "inStock": false,
+          "eligible": false,
+          "reason": "Esgotado",
+          "ramGB": 12,
+          "storageGB": 256,
+          "chipset": "Snapdragon 8 Elite"
+        },
+        {
+          "store": "iLoja",
+          "title": "Xiaomi POCO F8 Pro 5G 12GB/256GB",
+          "brand": "Xiaomi",
+          "model": "POCO F8 Pro",
+          "price": 3890.17,
+          "url": "https://ilojabr.com.br/products/xiaomi-poco-f8-pro-5g",
+          "inStock": false,
+          "eligible": false,
+          "reason": "Indisponível",
+          "ramGB": 12,
+          "storageGB": 256,
+          "payment": "Pix",
+          "warranty": "3 meses",
+          "installments": "18x R$ 296,06 sem juros",
+          "coupon": "BLACK50 — R$ 50 acima de R$ 1.000; validade e aplicação não confirmadas"
+        }
+      ],
+      "metadata": {
+        "status": "below_minimum",
+        "eligibleCount": 0,
+        "target": 20,
+        "minimum": 10,
+        "storesSearched": [
+          "REDMAGIC Brasil",
+          "iLoja",
+          "Mercado Livre",
+          "Amazon Brasil",
+          "Shopee",
+          "KaBuM!",
+          "Magalu",
+          "Motorola"
+        ],
+        "blockers": [
+          "Dois anúncios individuais esgotados",
+          "Resultados agregados acima do teto ou intermediários; sem confirmação individual",
+          "Frete Manaus e aplicação de cupom não confirmados"
+        ]
+      }
     }
   ]
 }
