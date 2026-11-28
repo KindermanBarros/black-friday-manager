@@ -2728,6 +2728,115 @@
         "Consultas agregadas e alternativas não forneceram estoque atual verificável; cobertura parcial.",
         "Frete Manaus e aplicação do cupom não confirmados."
       ]
+    },
+    {
+      "at": "2026-11-28T21:56:54.269Z",
+      "offers": [
+        {
+          "store": "REDMAGIC Brasil",
+          "title": "REDMAGIC 11 Air Phantom 12GB+256GB",
+          "brand": "REDMAGIC",
+          "model": "11 Air",
+          "price": 3799,
+          "url": "https://br.redmagic.gg/products/redmagic-11-air",
+          "inStock": false,
+          "eligible": false,
+          "reason": "Esgotado",
+          "ramGB": 12,
+          "storageGB": 256,
+          "chipset": "Snapdragon 8 Elite",
+          "shipping": "Frete grátis anunciado; Manaus não confirmado"
+        },
+        {
+          "store": "iLoja",
+          "title": "Xiaomi POCO F8 Pro 5G Prata 256GB",
+          "brand": "Xiaomi",
+          "model": "POCO F8 Pro",
+          "price": 3890.17,
+          "url": "https://ilojabr.com.br/products/xiaomi-poco-f8-pro-5g",
+          "inStock": false,
+          "eligible": false,
+          "reason": "Indisponível",
+          "ramGB": 12,
+          "storageGB": 256,
+          "payment": "Pix",
+          "warranty": "3 meses",
+          "shipping": "Frete grátis anunciado",
+          "installments": "18x R$296,06 sem juros",
+          "coupon": "BLACK50: R$50 acima de R$1000; validade e cumulatividade não confirmadas; hipotético R$3840,17"
+        },
+        {
+          "store": "iLoja",
+          "title": "REDMAGIC 9 Pro 5G Prata 512GB",
+          "brand": "REDMAGIC",
+          "model": "9 Pro",
+          "price": 4638.42,
+          "url": "https://ilojabr.com.br/products/redmagic-9-pro-5g",
+          "inStock": false,
+          "eligible": false,
+          "reason": "Acima do teto; estoque não revalidado em tempo real (indexação de dois dias)",
+          "ramGB": 16,
+          "storageGB": 512,
+          "payment": "Pix",
+          "warranty": "3 meses",
+          "coupon": "BLACK50 anunciado; hipotético R$4588,42; aplicação não confirmada"
+        },
+        {
+          "store": "iLoja",
+          "title": "Xiaomi 15T Pro 5G Preto 256GB",
+          "brand": "Xiaomi",
+          "model": "15T Pro",
+          "price": 4526.73,
+          "url": "https://ilojabr.com.br/products/xiaomi-15t-pro-5g",
+          "inStock": false,
+          "eligible": false,
+          "reason": "Acima do teto; estoque atual não confirmado",
+          "ramGB": 12,
+          "storageGB": 256,
+          "chipset": "Dimensity 9400+",
+          "payment": "Pix",
+          "warranty": "3 meses",
+          "coupon": "BLACK50 anunciado; hipotético R$4476,73; aplicação não confirmada"
+        }
+      ],
+      "metadata": {
+        "status": "below_minimum",
+        "eligibleCount": 0,
+        "target": 20,
+        "minimum": 10,
+        "storesSearched": [
+          "REDMAGIC Brasil",
+          "iLoja",
+          "Magalu",
+          "Shopee",
+          "Amazon Brasil",
+          "Mercado Livre",
+          "KaBuM!"
+        ],
+        "blockers": [
+          "Dois anúncios revalidados esgotados; demais candidatos acima do teto ou indexação antiga.",
+          "Consultas agregadas não confirmaram estoque de outros flagships; cobertura parcial.",
+          "Frete Manaus, impostos finais e aplicação de cupons não confirmados."
+        ]
+      },
+      "status": "below_minimum",
+      "eligibleCount": 0,
+      "target": 20,
+      "minimum": 10,
+      "storesSearched": [
+        "REDMAGIC Brasil",
+        "iLoja",
+        "Magalu",
+        "Shopee",
+        "Amazon Brasil",
+        "Mercado Livre",
+        "KaBuM!"
+      ],
+      "blockers": [
+        "Dois anúncios revalidados esgotados; demais candidatos acima do teto ou indexação antiga.",
+        "Consultas agregadas não confirmaram estoque de outros flagships; cobertura parcial.",
+        "Frete Manaus, impostos finais e aplicação de cupons não confirmados."
+      ]
     }
   ]
 }
