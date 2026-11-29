@@ -3052,6 +3052,72 @@
           "Nenhum cupom adicional confirmado"
         ]
       }
+    },
+    {
+      "at": "2026-11-29T02:01:23.023Z",
+      "offers": [
+        {
+          "store": "KaBuM!",
+          "title": "BluePC Pulse PGBP-PUL132",
+          "price": 5999,
+          "url": "https://kabum.com.br/produto/916594/pc-gamer-multi-by-bluepc-amd-ryzen-7-5700x-b450-geforce-rtx-5060-8gb-16gb-ddr4-ssd-m-2-pcie-512gb-fonte-600w-80-plus-pgbp-pul132",
+          "cpu": "AMD Ryzen 7 5700X",
+          "gpu": "NVIDIA GeForce RTX 5060",
+          "ramGB": 16,
+          "ssdGB": 512,
+          "vramGB": 8,
+          "inStock": true,
+          "stockStatus": "confirmed",
+          "eligible": true,
+          "seller": "2Eletro",
+          "payment": "Pix 15% desconto",
+          "installments": "10x R$ 705,76 sem juros",
+          "motherboard": "B450",
+          "psu": "600 W 80 Plus",
+          "warranty": "6 meses"
+        },
+        {
+          "store": "Pichau",
+          "title": "PC Gamer Pichau 65947",
+          "price": 6199.99,
+          "url": "https://pichau.com.br/pc-gamer-pichau-amd-ryzen-7-5700x-geforce-rtx-5060-8gb-16gb-ddr4-ssd-480gb-65947",
+          "cpu": "AMD Ryzen 7 5700X",
+          "gpu": "NVIDIA GeForce RTX 5060",
+          "ramGB": 16,
+          "ssdGB": 480,
+          "vramGB": 8,
+          "inStock": false,
+          "stockStatus": "uncertain",
+          "eligible": false,
+          "reason": "Acima do teto; 54 disponíveis e esgotado simultaneamente",
+          "seller": "Pichau",
+          "payment": "Pix 15% desconto",
+          "installments": "12x R$ 607,84 sem juros",
+          "shipping": "Frete grátis Sul e Sudeste anunciado",
+          "warranty": "Por componente"
+        }
+      ],
+      "metadata": {
+        "status": "below_minimum",
+        "eligibleCount": 1,
+        "target": 20,
+        "minimum": 10,
+        "storesSearched": [
+          "Pichau",
+          "TerabyteShop",
+          "KaBuM!",
+          "Amazon Brasil",
+          "Mercado Livre",
+          "Shopee",
+          "Magalu"
+        ],
+        "blockers": [
+          "Magalu: página histórica inacessível",
+          "Resultados restantes acima do teto, incompatíveis ou sem confirmação individual",
+          "Revalidação histórica parcial; nenhum cupom adicional confirmado",
+          "Frete KaBuM depende de CEP"
+        ]
+      }
     }
   ]
 }
